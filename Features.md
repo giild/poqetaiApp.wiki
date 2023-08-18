@@ -1,6 +1,6 @@
 Training accuracy & loss
 
-![HDF5 model list and chart](https://github.com/giild/ScarabApp/screenshot/hdf5_model_list.png)
+![HDF5 model list and chart](https://github.com/giild/ScarabApp/blob/main/screenshot/hdf5_model_list.png)
 
 You can view the accuracy and loss for the training by selecting HDF5 in the side bar. The loss uses red hue and accuracy uses dashed green lines. In an ideal training session, both training and test loss should be less than 0.05 or 5%. If the loss at the end of training is higher than the first 5 epochs, it indicates the model did not generalize.
 
