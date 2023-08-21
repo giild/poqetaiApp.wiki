@@ -22,6 +22,7 @@ Scarab uses the JSON models. We provide handy utilities to convert Tensorflow/Ke
 
 ![Model Diff headmap](https://github.com/giild/ScarabApp/blob/main/screenshot/diff_heatmap.png)
 
+If the training under or overfits, you can compare the epoch weights to see which weights were changed with heatmap. If the training accuracy doesn't get over 50% and loss goes crazy, you can view the changed between any 2 epochs. The heatmap shows how much a weight changed and gives you an indication of which weights caused the regression.
 
 ## Errors
 
