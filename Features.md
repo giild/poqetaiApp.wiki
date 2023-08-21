@@ -12,13 +12,16 @@ weights.19-0.913-0.250-0.770-0.790.h5
 
 weights.[epoch]-[train acc]-[train loss]-[test acc]-[test loss].h5
 
-If you didn't use that naming convention for the checkpoint files, use python to re-run validation and update the filename.
+If you didn't use that naming convention for the checkpoint files, use python to re-run validation and update the filename. We provide an example python script to show how to do run validate and rename the checkpoint file.
 
 ## JSON models
 
-Scarab uses the JSON models. We provide handy utilities to convert Tensorflow/Keras sequential models to JSON format. This way, it's portable and can be read by other languages.
+Scarab uses the JSON models. We provide handy utilities to convert Tensorflow/Keras sequential models to JSON format. This makes the model more portable and allows you to read it with the language of your choice. Currently we haven't defined a JSON schema for the JSON format, but it's straight forward. If enough people ask for JSON schema definition, we can add it to the feature request in future releases.
 
 ## Checkpoint Diffs
+
+![Model Diff headmap](https://github.com/giild/ScarabApp/blob/main/screenshot/diff_heatmap.png)
+
 
 ## Errors
 
