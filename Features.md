@@ -18,6 +18,8 @@ If you didn't use that naming convention for the checkpoint files, use python to
 
 Scarab uses the JSON models. We provide handy utilities to convert Tensorflow/Keras sequential models to JSON format. This makes the model more portable and allows you to read it with the language of your choice. Currently we haven't defined a JSON schema for the JSON format, but it's straight forward. If enough people ask for JSON schema definition, we can add it to the feature request in future releases.
 
+![List of JSON models](https://github.com/giild/ScarabApp/blob/main/screenshot/json_model_list.png)
+
 ## Checkpoint Diffs
 
 ![Model Diff headmap](https://github.com/giild/ScarabApp/blob/main/screenshot/diff_heatmap.png)
