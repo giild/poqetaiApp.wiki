@@ -1,6 +1,10 @@
 # What are model regressions?
 
+At a high level, models prediction performance can degrade during training or after it's deployed. In the case of training, sometimes back-propagation adjusts the weights in a way that negatively impacts accuracy and loss. Sometimes, training is able to recover and continue to improve. Other times, the accuracy and loss on the test dataset degrades to the point where it never recovers. When training doesn't produce good results on the test dataset, the first people do is increase the size and variety of the training data.
+
+
 ## References
 
 (https://www.nature.com/articles/s41598-022-15245-z)
+
 (https://www.nannyml.com/blog/91-of-ml-perfomance-degrade-in-time)
