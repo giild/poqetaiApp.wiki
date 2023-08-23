@@ -34,6 +34,16 @@ View the prediction errors for the test dataset in an user-friendly format. In a
  
 ## Reports
 
+After you use the scarab python utilities to create error reports, Scarab can create reports for the training session.
+
+![Training Report](https://github.com/giild/ScarabApp/blob/main/screenshot/train_session_error_report.png)
+
+Visualize the accuracy of the training session for the test dataset. In an ideal training session, the accuracy across all classes improves and doesn't get worse. If the generalization score for a test image is below 0.5, it indicates the model did not generalize well for that record.
+
+![Generalization Score Report](https://github.com/giild/ScarabApp/blob/main/screenshot/generalization_distribution.png)
+
+The distribute of generalization score shows you how well a model generalized to the test data. When the model generalizes well for the test data, most of the test data should have scores above 0.80.
+
 ## Profiles
 
 ![Visualize the activation for each layer output](https://github.com/giild/ScarabApp/blob/main/screenshot/profile_activation_heatmap.png)
