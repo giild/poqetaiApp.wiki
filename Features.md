@@ -28,6 +28,14 @@ If the training under or overfits, you can compare the epoch weights to see whic
 
 ## Errors
 
+![Test errors for Epoch](https://github.com/giild/ScarabApp/blob/main/screenshot/epoch_test_img_report.png)
+
+View the prediction errors for the test dataset in an user-friendly format. In a future release, we may add support for viewing training errors in each epoch.
+ 
 ## Reports
 
 ## Profiles
+
+![Visualize the activation for each layer output](https://github.com/giild/ScarabApp/blob/main/screenshot/profile_activation_heatmap.png)
+
+Looking at the activations for each layer gives you more details on test failures. In future release, we plan to make it easy to compare contrast the profiles of good and bad predictions. This should give users more information to debug and improve the model.
