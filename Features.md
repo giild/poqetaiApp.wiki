@@ -28,6 +28,10 @@ If the training under or overfits, you can compare the epoch weights to see whic
 
 ## Errors
 
+![List of Test errors and generate reports](https://github.com/giild/ScarabApp/blob/main/screenshot/error_list.png)
+
+Scarab can generate error reports from the epoch error report created by the python utilities.
+
 ![Test errors for Epoch](https://github.com/giild/ScarabApp/blob/main/screenshot/epoch_test_img_report.png)
 
 View the prediction errors for the test dataset in an user-friendly format. In a future release, we may add support for viewing training errors in each epoch.
