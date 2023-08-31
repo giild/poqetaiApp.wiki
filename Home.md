@@ -11,3 +11,8 @@ Current Release - Beta 0.8 August 2023
 * Tensorflow Dataset 4.8.0
 * Tensorflow Metal 0.6.0
 * Keras 0.3.5
+
+## Welcome Video
+
+## Next Steps
+
