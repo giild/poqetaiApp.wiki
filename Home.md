@@ -12,6 +12,8 @@ Current Release - Beta 0.8 August 2023
 * Tensorflow Metal 0.6.0
 * Keras 0.3.5
 
+**Note: Keras is moving to keras_core in the near future. One significant change is keras_core deprecates HDF5 format. This is unfortunate, since keras_core won't be backward compatible.**
+
 ## Welcome Video
 
 ## Next Steps
