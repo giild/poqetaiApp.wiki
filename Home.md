@@ -20,3 +20,4 @@ Current Release - Beta 0.8 August 2023
 
 [5 Min Quickstart](https://github.com/giild/ScarabApp/wiki/5-Min-QuickStart)
 
+[10 Min Quickstart](https://github.com/giild/ScarabApp/wiki/Ten-Min-QuickStart)
