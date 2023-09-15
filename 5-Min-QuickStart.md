@@ -5,7 +5,7 @@ This quickstart tutorial is meant to give new users a quick overview. You will n
 [Video for the tutorial](https://youtube.com/)
 
 1. Unzip the sample project
-2. Start Scarab
+2. Start pocketai
 3. Open the project
 4. View the accuracy loss chart
 5. View the model weights
