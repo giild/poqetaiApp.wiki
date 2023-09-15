@@ -1,12 +1,12 @@
 Training accuracy & loss
 
-![HDF5 model list and chart](https://github.com/giild/ScarabApp/blob/main/screenshot/hdf5_model_list.png)
+![HDF5 model list and chart](https://github.com/giild/pocketaiApp/blob/main/screenshot/hdf5_model_list.png)
 
 You can view the accuracy and loss for the training by selecting HDF5 in the side bar. The loss uses red hue and accuracy uses dashed green lines. In an ideal training session, both training and test loss should be less than 0.05 or 5%. If the loss at the end of training is higher than the first 5 epochs, it indicates the model did not generalize.
 
 ## Checkpoint Models
 
-Scarab expects the checkpoint files to have the training and test accuracy loss in the filename. For example: 
+pocketai expects the checkpoint files to have the training and test accuracy loss in the filename. For example: 
 
 weights.19-0.913-0.250-0.770-0.790.h5
 
@@ -16,40 +16,40 @@ If you didn't use that naming convention for the checkpoint files, use python to
 
 ## JSON models
 
-Scarab uses the JSON models. We provide handy utilities to convert Tensorflow/Keras sequential models to JSON format. This makes the model more portable and allows you to read it with the language of your choice. Currently we haven't defined a JSON schema for the JSON format, but it's straight forward. If enough people ask for JSON schema definition, we can add it to the feature request in future releases.
+pocketai uses the JSON models. We provide handy utilities to convert Tensorflow/Keras sequential models to JSON format. This makes the model more portable and allows you to read it with the language of your choice. Currently we haven't defined a JSON schema for the JSON format, but it's straight forward. If enough people ask for JSON schema definition, we can add it to the feature request in future releases.
 
-![List of JSON models](https://github.com/giild/ScarabApp/blob/main/screenshot/json_model_list.png)
+![List of JSON models](https://github.com/giild/pocketaiApp/blob/main/screenshot/json_model_list.png)
 
 ## Checkpoint Diffs
 
-![Model Diff headmap](https://github.com/giild/ScarabApp/blob/main/screenshot/diff_heatmap.png)
+![Model Diff headmap](https://github.com/giild/pocketaiApp/blob/main/screenshot/diff_heatmap.png)
 
 If the training under or overfits, you can compare the epoch weights to see which weights were changed with heatmap. If the training accuracy doesn't get over 50% and loss goes crazy, you can view the changed between any 2 epochs. The heatmap shows how much a weight changed and gives you an indication of which weights caused the regression.
 
 ## Errors
 
-![List of Test errors and generate reports](https://github.com/giild/ScarabApp/blob/main/screenshot/error_list.png)
+![List of Test errors and generate reports](https://github.com/giild/pocketaiApp/blob/main/screenshot/error_list.png)
 
-Scarab can generate error reports from the epoch error report created by the python utilities.
+pocketai can generate error reports from the epoch error report created by the python utilities.
 
-![Test errors for Epoch](https://github.com/giild/ScarabApp/blob/main/screenshot/epoch_test_img_report.png)
+![Test errors for Epoch](https://github.com/giild/pocketaiApp/blob/main/screenshot/epoch_test_img_report.png)
 
 View the prediction errors for the test dataset in an user-friendly format. In a future release, we may add support for viewing training errors in each epoch.
  
 ## Reports
 
-After you use the scarab python utilities to create error reports, Scarab can create reports for the training session.
+After you use the pocketai python utilities to create error reports, pocketai can create reports for the training session.
 
-![Training Report](https://github.com/giild/ScarabApp/blob/main/screenshot/train_session_error_report.png)
+![Training Report](https://github.com/giild/pocketaiApp/blob/main/screenshot/train_session_error_report.png)
 
 Visualize the accuracy of the training session for the test dataset. In an ideal training session, the accuracy across all classes improves and doesn't get worse. If the generalization score for a test image is below 0.5, it indicates the model did not generalize well for that record.
 
-![Generalization Score Report](https://github.com/giild/ScarabApp/blob/main/screenshot/generalization_distribution.png)
+![Generalization Score Report](https://github.com/giild/pocketaiApp/blob/main/screenshot/generalization_distribution.png)
 
 The distribute of generalization score shows you how well a model generalized to the test data. When the model generalizes well for the test data, most of the test data should have scores above 0.80.
 
 ## Profiles
 
-![Visualize the activation for each layer output](https://github.com/giild/ScarabApp/blob/main/screenshot/profile_activation_heatmap.png)
+![Visualize the activation for each layer output](https://github.com/giild/pocketaiApp/blob/main/screenshot/profile_activation_heatmap.png)
 
 Looking at the activations for each layer gives you more details on test failures. In future release, we plan to make it easy to compare contrast the profiles of good and bad predictions. This should give users more information to debug and improve the model.
