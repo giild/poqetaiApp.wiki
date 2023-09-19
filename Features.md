@@ -34,11 +34,11 @@ pocketai can generate error reports from the epoch error report created by the p
 
 ![Test errors for Epoch](https://github.com/giild/pocketaiApp/blob/main/screenshot/epoch_test_img_report.png)
 
-View the prediction errors for the test dataset in an user-friendly format. In a future release, we may add support for viewing training errors in each epoch.
+View the prediction errors for the test dataset in a friendly format. In a future release, we may add support for viewing training errors in each epoch.
  
 ## Reports
 
-After you use the pocketai python utilities to create error reports, pocketai can create reports for the training session.
+After you use the pocketai python utilities to create error reports, pocketai can create aggregate summaries from the raw reports.
 
 ![Training Report](https://github.com/giild/pocketaiApp/blob/main/screenshot/train_session_error_report.png)
 
