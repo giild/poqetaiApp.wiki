@@ -41,10 +41,18 @@ Debugging the weights of a vision model often involves a combination of the abov
 3. **Gradient visualization** is a generic term. The types of gradient visualization in research literature are: input gradient visualization also called class activation maps (CAM), weight gradient magnitudes and weight update heatmap.
 
 ### CAM
-For computer vision models that use convolutional layers, can overlay a heatmap of the model's output on the original image to see which regions of the image contribute most to the prediction or loss. Basically, highlighting the parts of the image the model had stronger actiations.
+Computer vision models that use convolutional layers can overlay a heatmap of the model's output on the original image to see which regions of the image contribute most to the prediction or loss. Basically, highlighting the parts of the image the model had stronger activations.
 
 ### Weight gradient magnitude 
 The common method is to create histograms of the gradients. It's also called HOG (histogram of oriented gradients).
 
 ### Weight update heatmap
 This is the approach used by pocketai. The idea of using heatmaps to visualize model weights has been around for decades, but hasn't been popular. This is mainly due to the performance, responsiveness and size of models. Rendering a heatmap with half million weights doesn't work well in a webpage and tools like python are not well suited to building these types of tool. Rendering multiple large heatmaps for a model with 20 million weights isn't easy. When we scale this to LLM with 100 billion weights, it quickly crashes the browser. To make this work, the tool needs to render heatmaps with millions of weights within 1-2 seconds and no more than 5 seconds.
+
+4. **Weight statistics** looks at weight values to identify areas that are too large or small. The main limitation there are no general guidelines that apply to all models. Depending on the training data, number of layers, activation function, learning rate and training duration, larger value could be important.
+
+5. **Layer outputs** can provide insight to what the layer considers important.
+
+6. **Compare with pre-trained models** might be useful if there's a similar model. Even if you use transfer learning with a pre-trained model, there's no guarantee this will provide insight. The key is how you visualize the differences between your model and the pre-trained models.
+
+7. **Regularization techniques** can stabilize the weights during training, but it doesn't help understand what parts of the layers are important.
