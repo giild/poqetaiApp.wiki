@@ -61,7 +61,8 @@ This is the approach used by pocketai. The idea of using heatmaps to visualize m
 
 9. **Debugging loss and gradients by monitoring** the loss function isn't practical.
 
-10. **Reducing model complexity** is often used to 
+10. **Reducing model complexity** is often used to fix overfitting or vanishing gradient issues. Common steps are remove layers, add batchnorm, add maxpool or change activation function. Using a simpler model can help, but it's trial and error.
 
-11.
+11. **Cross-validation** is used to look at performance on subsets of the data. It's always good to look at the data and determine if it needs to be tweaked. Cross validation by itself isn't enough. It's important to use it with other techniques.
+
 
