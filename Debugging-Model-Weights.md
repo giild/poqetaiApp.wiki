@@ -2,9 +2,9 @@
 
 Here is what ChatGPT says
 
-### Prompt: Is it possible to debug the weights of a vision model?
+**Prompt: Is it possible to debug the weights of a vision model?**
 
-### ChatGPT
+**ChatGPT**
 
 Debugging the weights of a vision model, or any neural network model, can be a challenging task due to the complex and high-dimensional nature of the weights and their interactions. However, there are several techniques and approaches you can use to diagnose and address issues with the weights of a vision model:
 
