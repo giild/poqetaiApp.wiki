@@ -56,8 +56,6 @@ Looking at the activations for each layer gives you more details on test failure
 
 ## CSV log files
 
-## Profiles
-
 ![Visualize the activation for each layer output](https://github.com/giild/pocketaiApp/blob/main/screenshot/csv_charts.png)
 
 If you setup the training to save the accuracy and loss to a CSV (comma separated value) file, you can view the results in a line chart. Pocketai expects the first column to be the epoch, followed by the training accuracy, loss, test accuracy, loss. 
