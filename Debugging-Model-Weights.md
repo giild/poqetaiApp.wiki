@@ -51,8 +51,17 @@ This is the approach used by pocketai. The idea of using heatmaps to visualize m
 
 4. **Weight statistics** looks at weight values to identify areas that are too large or small. The main limitation there are no general guidelines that apply to all models. Depending on the training data, number of layers, activation function, learning rate and training duration, larger value could be important.
 
-5. **Layer outputs** can provide insight to what the layer considers important. One common technique is to render the output as an image, but that is difficult to interpret. More often than not, the rendering creates more confusion and gives people false impression of what the layer considers important. Pocketai looks at the layer output for good and bad prediction to highlight the differences. Instead of interpreting an abstract rendering, we focus on visualizing changes that cause errors and tracing that back to the layer weights.
+5. **Layer outputs** can provide insight to what the layer considers important. One common technique is to render the output as an image, but that is difficult to interpret. More often than not, the rendering creates more confusion and gives people false impression of what the layer considers important. Pocketai compares the layer output for good and bad prediction to highlight the differences in a heatmap. Instead of interpreting an abstract rendering, we focus on visualizing changes that cause errors and tracing that back to the layer weights.
 
 6. **Compare with pre-trained models** might be useful if there's a similar model. Even if you use transfer learning with a pre-trained model, there's no guarantee this will provide insight. The key is how you visualize the differences between your model and the pre-trained models.
 
 7. **Regularization techniques** can stabilize the weights during training, but it doesn't help understand what parts of the layers are important.
+
+8. **Check for weight initialization issues** is a good thing to do when the accuracy never gets above 50%.
+
+9. **Debugging loss and gradients by monitoring** the loss function isn't practical.
+
+10. **Reducing model complexity** is often used to 
+
+11.
+
