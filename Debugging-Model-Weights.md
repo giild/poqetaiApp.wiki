@@ -31,3 +31,11 @@ Debugging the weights of a vision model, or any neural network model, can be a c
 11. **Cross-Validation**: Use cross-validation techniques to assess the model's performance on different subsets of your data, which can help you detect overfitting or underfitting issues related to the model's weights.
 
 Debugging the weights of a vision model often involves a combination of the above techniques and careful analysis of the model's behavior during training and inference. It's important to have a good understanding of neural network fundamentals and debugging tools to effectively diagnose and address weight-related issues.
+
+## Pros and Cons of existing techniques
+
+1. **Visualizing filters** might be useful in the future, but it often creates more confusion. When a model trains, it adjusts the filters until they highlight features that produce good results. Often these filters produce outputs that don't make sense to humans. When researchers render the image produced by the filters, it isn't obvious why the training arrived at those specific filters. Interpreting the filters is close to impossible.
+
+2. **Activation visualization** can help if you use it effectively. For example, rendering the layer output as an image often is confusing and not helpful. Instead of rendering the activation output for each layer, it's more useful to compare the activation between good and bad predictions.
+
+3. **Gradient visualization** is a generic term
