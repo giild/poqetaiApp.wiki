@@ -53,3 +53,11 @@ The distribute of generalization score shows you how well a model generalized to
 ![Visualize the activation for each layer output](https://github.com/giild/pocketaiApp/blob/main/screenshot/profile_activation_heatmap.png)
 
 Looking at the activations for each layer gives you more details on test failures. In future release, we plan to make it easy to compare contrast the profiles of good and bad predictions. This should give users more information to debug and improve the model.
+
+## CSV log files
+
+## Profiles
+
+![Visualize the activation for each layer output](https://github.com/giild/pocketaiApp/blob/main/screenshot/csv_charts.png)
+
+If you setup the training to save the accuracy and loss to a CSV (comma separated value) file, you can view the results in a line chart. Pocketai expects the first column to be the epoch, followed by the training accuracy, loss, test accuracy, loss. 
