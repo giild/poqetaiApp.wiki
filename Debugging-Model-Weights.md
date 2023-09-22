@@ -32,7 +32,7 @@ Debugging the weights of a vision model, or any neural network model, can be a c
 
 Debugging the weights of a vision model often involves a combination of the above techniques and careful analysis of the model's behavior during training and inference. It's important to have a good understanding of neural network fundamentals and debugging tools to effectively diagnose and address weight-related issues.
 
-## Pros and Cons of existing techniques
+## Pros and Cons of each techniques
 
 1. **Visualizing filters** might be useful in the future, but it often creates more confusion. When a model trains, it adjusts the filters until they highlight features that produce good results. Often these filters produce outputs that don't make sense to humans. When researchers render the image produced by the filters, it isn't obvious why the training arrived at those specific filters. Interpreting the filters is close to impossible.
 
