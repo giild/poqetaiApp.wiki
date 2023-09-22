@@ -22,9 +22,9 @@ pocketai uses the JSON models. We provide handy utilities to convert Tensorflow/
 
 View the layer weights as heatmaps to see relative importance of weights
 
-![Layer weight 1](https://github.com/giild/pocketaiApp/blob/main/screenshot/layer_weight1.png)
+![Layer weight 1](https://github.com/giild/pocketaiApp/blob/main/screenshot/layer_weights1.png)
 
-![Layer weight 2](https://github.com/giild/pocketaiApp/blob/main/screenshot/layer_weight2.png)
+![Layer weight 2](https://github.com/giild/pocketaiApp/blob/main/screenshot/layer_weights2.png)
 
 ## Checkpoint Diffs
 
