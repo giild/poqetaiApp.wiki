@@ -44,7 +44,7 @@ Debugging the weights of a vision model often involves a combination of the abov
 Vision models that use convolutional layers can overlay a heatmap of the model's output on the original image to see which regions of the image contribute to the prediction or loss. Basically, highlighting the parts of the image based on the model activations.
 
 #### Weight gradient magnitude 
-The common method is to create histograms of the gradients. It's also called HOG (histogram of oriented gradients).
+The common method is to create histograms of the gradients. It's also called HOG (histogram of oriented gradients). Histograms are difficult to interpret, especially when there are thousands on a single chart.
 
 #### Weight update heatmap
 This is the approach used by pocketai. The idea of using heatmaps to visualize model weights has been around for decades, but hasn't been popular. This is mainly due to the performance, responsiveness and size of models. Rendering a heatmap with half million weights doesn't work well in a webpage and python is not well suited to building massive heatmaps. Rendering multiple large heatmaps for a model with 20 million weights isn't easy. When you scale this to LLM with 100 billion weights, Jupyter notebook quickly crashes the browser. To make this work, the tool needs to render heatmaps with millions of weights within 1-2 seconds and no more than 5 seconds. Python being the defacto language for ML engineers has been a roadblock. Pocketai is written with Swift to maximize performance.
