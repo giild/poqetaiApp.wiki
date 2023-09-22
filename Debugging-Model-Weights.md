@@ -34,7 +34,7 @@ Debugging the weights of a vision model often involves a combination of the abov
 
 ## Pros and Cons of each techniques
 
-1. **Visualizing filters** might be useful in the future, but it often creates more confusion. When a model trains, it adjusts the filters until they highlight features that produce good results. Often these filters produce outputs that don't make sense to humans. When researchers render the image produced by the filters, it isn't obvious why the training arrived at those specific filters. Interpreting the filters is close to impossible.
+1. **Visualizing filters** might be useful in the future, but it often creates more confusion. When a model trains, it adjusts the filters until they highlight features that produce good results. Often these filters produce outputs that don't make sense to humans. When researchers render the image produced by the filters, it isn't obvious why the training arrived at those specific filters. Interpreting the filters is close to impossible right now, but hopefully in a few years it will be common place.
 
 2. **Activation visualization** can help if you use it effectively. For example, rendering the layer output as an image often is confusing and not helpful. Instead of rendering the activation output for each layer, it's more useful to compare the activation between good and bad predictions.
 
