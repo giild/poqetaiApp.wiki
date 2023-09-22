@@ -20,6 +20,12 @@ pocketai uses the JSON models. We provide handy utilities to convert Tensorflow/
 
 ![List of JSON models](https://github.com/giild/pocketaiApp/blob/main/screenshot/json_model_list.png)
 
+View the layer weights as heatmaps to see relative importance of weights
+
+![Layer weight 1](https://github.com/giild/pocketaiApp/blob/main/screenshot/layer_weight1.png)
+
+![Layer weight 2](https://github.com/giild/pocketaiApp/blob/main/screenshot/layer_weight2.png)
+
 ## Checkpoint Diffs
 
 ![Model Diff headmap](https://github.com/giild/pocketaiApp/blob/main/screenshot/diff_heatmap.png)
