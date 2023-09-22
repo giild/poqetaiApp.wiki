@@ -1,4 +1,10 @@
-Training accuracy & loss
+## Project setting
+
+Project setting lets you point to training and test dataset. This makes it easy to scroll through the test results.
+
+![project setting](https://github.com/giild/pocketaiApp/blob/main/screenshot/project_setting.png)
+
+## Training accuracy & loss
 
 ![HDF5 model list and chart](https://github.com/giild/pocketaiApp/blob/main/screenshot/hdf5_model_list.png)
 
