@@ -58,7 +58,13 @@ The distribute of generalization score shows you how well a model generalized to
 
 ![Visualize the activation for each layer output](https://github.com/giild/pocketaiApp/blob/main/screenshot/profile_activation_heatmap.png)
 
-Looking at the activations for each layer gives you more details on test failures. In future release, we plan to make it easy to compare contrast the profiles of good and bad predictions. This should give users more information to debug and improve the model.
+Looking at the activations for each layer gives you more details on test failures. If there are epochs that got the prediction correct and wrong for the same image, you can look at the activation heatmap to compare.
+
+![activation diff 1](https://github.com/giild/pocketaiApp/blob/main/screenshot/profile_diff1.png)
+
+![activation diff 2](https://github.com/giild/pocketaiApp/blob/main/screenshot/profile_diff2.png)
+
+Visualize the difference between two profiles and see which layers are causing errors.
 
 ## CSV log files
 
