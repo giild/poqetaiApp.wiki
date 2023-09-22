@@ -1,6 +1,6 @@
-# What are some existing techniques for debugging models
+# What are some techniques for debugging models?
 
-Here is what ChatGPT says
+## Here is what ChatGPT says
 
 **Prompt: Is it possible to debug the weights of a vision model?**
 
