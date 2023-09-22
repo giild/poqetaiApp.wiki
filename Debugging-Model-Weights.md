@@ -57,9 +57,9 @@ This is the approach used by pocketai. The idea of using heatmaps to visualize m
 
 7. **Regularization techniques** can stabilize the weights during training, but it doesn't help understand what parts of the layers are important. Most machine learning frameworks support regularization as a configurable setting for a layer. The trade off with regularization is finding the optimal level to balance bias and variance to minimize total error.
 
-8. **Check for weight initialization issues** is a good thing to do when the accuracy never gets above 50%.
+8. **Check for weight initialization issues** is a good thing to do when the accuracy never gets above 50%. When you train a model from scratch, it's common to randomly initialize the weights. If the initial weight values are bad, you won't know until after the training run finishes. When that happens, it's common to start from scratch.
 
-9. **Debugging loss and gradients by monitoring** the loss function isn't practical.
+9. **Debugging loss and gradients by monitoring** the loss function can be done when the model and dataset is small. When the dataset is large, it often is impractical and difficult to sift through gigabytes of logs to determine what happened.
 
 10. **Reducing model complexity** is often used to fix overfitting or vanishing gradient issues. Common steps are remove layers, add batchnorm, add maxpool or change activation function. Using a simpler model can help, but it's trial and error.
 
