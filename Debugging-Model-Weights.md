@@ -53,9 +53,9 @@ This is the approach used by pocketai. The idea of using heatmaps to visualize m
 
 5. **Layer outputs** can provide insight to what the layer considers important. One common technique is to render the output as an image, but that is difficult to interpret. More often than not, the rendering creates more confusion and gives people false impression of what the layer considers important. Pocketai compares the layer output for good and bad prediction to highlight the differences in a heatmap. Instead of interpreting an abstract rendering, we focus on visualizing changes that cause errors and tracing that back to the layer weights.
 
-6. **Compare with pre-trained models** might be useful if there's a similar model. Even if you use transfer learning with a pre-trained model, there's no guarantee this will provide insight. The key is how you visualize the differences between your model and the pre-trained models. A common transfer learning technique is to freeze the pre-trained model weights and update the additional layers. This means comparing your model to pre-trained models like Mobilenet is useless.
+6. **Compare with pre-trained models** might be useful if there's a similar model. Even if you use transfer learning with a pre-trained model, there's no guarantee this will provide insight. The key is how you visualize the differences between your model and the pre-trained models. A common transfer learning technique is to freeze the pre-trained model weights and update the additional layers for your model. This means comparing your model to pre-trained models like Mobilenet is useless.
 
-7. **Regularization techniques** can stabilize the weights during training, but it doesn't help understand what parts of the layers are important.
+7. **Regularization techniques** can stabilize the weights during training, but it doesn't help understand what parts of the layers are important. Most machine learning frameworks support regularization as a configurable setting for a layer. The trade off with regularization is finding the optimal level to balance bias and variance to minimize total error.
 
 8. **Check for weight initialization issues** is a good thing to do when the accuracy never gets above 50%.
 
