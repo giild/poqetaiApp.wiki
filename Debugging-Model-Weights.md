@@ -38,7 +38,7 @@ Debugging the weights of a vision model often involves a combination of the abov
 
 2. **Activation visualization** can help, if you use it effectively. For example, rendering the layer output as an image often is confusing and not helpful. Instead of rendering the activation output for each layer, it's more useful to compare the activation between good and bad predictions. Trying to interpret hundreds of images produced by the filters for the input can be like looking for blue marbles in a sea of marbles.
 
-3. **Gradient visualization** is a generic term. The types of gradient visualization in research papers incldue: input gradient visualization also called class activation maps (CAM), weight gradient magnitudes and weight update heatmap.
+3. **Gradient visualization** is a generic term. The types of gradient visualization in research papers incldue: input gradient visualization also called **class activation maps (CAM), weight gradient magnitudes and weight update heatmap**.
 
 - **CAM**
 Vision models that use convolutional layers can overlay a heatmap of the model's output on the original image to see which regions of the image contribute to the prediction or loss. Basically, highlighting the parts of the image based on the model activations.
