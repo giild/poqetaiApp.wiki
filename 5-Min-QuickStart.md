@@ -11,4 +11,3 @@ This quickstart tutorial is meant to give new users a quick overview. You will n
 5. View the model weights
 6. Create a diff between two checkpoints
 7. View checkpoint diff
-8. View profile for an image
