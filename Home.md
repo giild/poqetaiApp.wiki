@@ -28,4 +28,6 @@ Current Release - Beta 0.8 September 2023
 
 We recommend using Conda and virtual environments. There are example Conda configuration files for MacOS and Windows in the config folder of pocketai-utilties. pocketai is a MacOS app, but we provide Windows configuration for convenience. If you need help installing Tensorflow on Apple Silicon Macbook, follow the youtube video in the link by Jeff Heaton
 
+[pocketai utilities conda config](https://github.com/giild/pocketai-utilities/tree/main/config)
+
 [![Apple Silicon Install](http://img.youtube.com/vi/o4-bI_iZKPA/0.jpg)](https://www.youtube.com/watch?v=o4-bI_iZKPA)
