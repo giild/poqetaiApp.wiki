@@ -40,13 +40,15 @@ If the model under or overfits, you can compare the epoch weights to visualize t
 
 ## Errors
 
+Pocketai python scripts can generate reports for the test dataset. Calculate the generalization score for each epoch and get a better idea of how well the model generalized for the test dataset. The python utilities are on github and free for everyone to use. In the future, pocketai will call the python scripts from the UI and make it easier for beginners. 
+
 ![List of Test errors and generate reports](https://github.com/giild/pocketaiApp/blob/main/screenshot/error_list.png)
 
-pocketai can generate error reports from the epoch error report created by the python utilities.
+Visualize the errors for each epoch and quickly scroll through the results. Sort or filter the results to get a better understanding of the dataset and what might improve generalization.
 
 ![Test errors for Epoch](https://github.com/giild/pocketaiApp/blob/main/screenshot/epoch_test_img_report.png)
 
-View the prediction errors for the test dataset in a friendly format. In a future release, we may add support for viewing training errors in each epoch.
+Link to tutorial video for errors
  
 ## Reports
 
