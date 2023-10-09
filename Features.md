@@ -19,6 +19,7 @@ weights.19-0.913-0.250-0.770-0.790.h5
 weights.[epoch]-[train acc]-[train loss]-[test acc]-[test loss].h5
 
 If you didn't use that naming convention for the checkpoint files, use python to re-run validation and update the filename. We provide an example python script to show how to do run validate and rename the checkpoint file.
+[example rename script](https://github.com/giild/pocketai-utilities/wiki/Tensorflow-Examples)
 
 ## JSON models
 
