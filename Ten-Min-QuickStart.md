@@ -15,10 +15,10 @@ This tutorial demonstrates how to create a new project and analyze your model. T
 1. Train your model or download the sample
 2. Create a folder for the project
 3. Copy the checkpoint files to a sub-folder named hdf5 that you just created
-4. Run the model conversion script to create the JSON versions
-5. Start pocketai
-6. Create the project
-7. View the accuracy loss line chart
+4. Start pocketai
+5. Create the project
+6. View the accuracy loss line chart
+7. Click convert model button
 8. View heatmap of layer weights
 9. Create model diff
 10. Open CSV log file created by training
