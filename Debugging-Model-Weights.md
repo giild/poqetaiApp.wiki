@@ -65,4 +65,6 @@ This is the approach used by pocketai. The idea of using heatmaps to visualize m
 
 11. **Cross-validation** is used to look at performance on subsets of the data. It's always good to look at the data and determine if it needs to be tweaked. Cross validation by itself isn't enough. It's important to use it with other techniques.
 
+## Deep dive into each technique
 
+We plan to make videos for each technique and do a deep dive. Debugging ML models is an art and takes time to learn.
