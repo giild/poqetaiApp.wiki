@@ -17,8 +17,9 @@ This tutorial demonstrates how to create a new project and analyze your model. T
 3. Copy the checkpoint files to a sub-folder named hdf5 that you just created
 4. Start pocketai
 5. Create the project
-6. View the accuracy loss line chart
-7. Click convert model button
-8. View heatmap of layer weights
-9. Create model diff
-10. Open CSV log file created by training
+6. Set the conda environment settings
+7. View the accuracy loss line chart
+8. Click convert model button
+9. View heatmap of layer weights
+10. Create model diff
+11. Open CSV log file created by training
