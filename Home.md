@@ -38,3 +38,7 @@ We recommend using Conda and virtual environments. There are example Conda confi
 Models with more than 15 million parameters or have checkpoint files larger than 50 megabytes aren't recommended.
 
 Large model support is coming in a future release. The design of Tensorflow, Keras and pyTorch model API are optimize for training and running models on expensive hardware. We have strategies for working around these design choices. We'll make announcements as the release date gets closer.
+
+## Apple Metal Plugin
+
+If you get a memory error training with Resnet50, DenseNet or MobileNet on MacOS Sonoma, make sure you update XCode. There's changes to Apple Metal API, which requires updating XCode and additional libraries.
