@@ -32,3 +32,7 @@ We recommend using Conda and virtual environments. There are example Conda confi
 [pocketai utilities conda config](https://github.com/giild/pocketai-utilities/tree/main/config)
 
 [![Apple Silicon Install](http://img.youtube.com/vi/o4-bI_iZKPA/0.jpg)](https://www.youtube.com/watch?v=o4-bI_iZKPA)
+
+## Model Size Limitation
+
+Models with more than 15 million parameters or have checkpoint files larger than 50 megabytes are not recommended. Large model support is coming in a future release. The design of Tensorflow, Keras and pyTorch model API are optimize for training and running models on expensive hardware. We have strategies for working around these design choices. We will make announcements as the release date gets closer.
