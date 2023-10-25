@@ -35,7 +35,7 @@ We recommend using Conda and virtual environments. There are example Conda confi
 
 ## Model Size Limitation
 
-Models with more than 15 million parameters or have checkpoint files larger than 50 megabytes aren't recommended.
+Models with more than 10 million parameters or have checkpoint files larger than 45 megabytes aren't recommended.
 
 Large model support is coming in a future release. The design of Tensorflow, Keras and pyTorch model API are optimize for training and running models on expensive hardware. We have strategies for working around these design choices. We'll make announcements as the release date gets closer.
 
