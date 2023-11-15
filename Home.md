@@ -1,11 +1,11 @@
 ![pocketai Icon](https://github.com/giild/pocketaiApp/blob/main/images/pocketai_256.png)
 ![pocketai lite Icon](https://github.com/giild/pocketaiApp/blob/main/images/pocketai-lite_256.png)
 
-Welcome to the pocket ai wiki!
+Welcome to the poqet ai wiki!
 
 The current plan is to use the wiki as the primary place for product documentation. The wiki should have the most "up-to-date" information on past and current releases of pocketai. If you feel there are topics or features that need more documentation, please create an issue ticket.
 
-Current Release - Beta 0.8 September 2023
+Current Release - Beta 0.8 October 2023
 
 * MacOS Ventura 13.5
 * Apple Silicon M1 & M2
@@ -21,9 +21,9 @@ Current Release - Beta 0.8 September 2023
 
 ## Next Steps
 
-[5 Min Quickstart](https://github.com/giild/ScarabApp/wiki/5-Min-QuickStart)
+[5 Min Quickstart](https://github.com/giild/poqetaiApp/wiki/5-Min-QuickStart)
 
-[10 Min Quickstart](https://github.com/giild/ScarabApp/wiki/Ten-Min-QuickStart)
+[10 Min Quickstart](https://github.com/giild/poqetaiApp/wiki/Ten-Min-QuickStart)
 
 ## Tensorflow Installation
 
